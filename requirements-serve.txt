@@ -1,0 +1,2 @@
+# Serving stack (Linux + NVIDIA GPU, Python 3.12). Install inside WSL2.
+vllm
